@@ -1,3 +1,7 @@
+[![make.fun · best-point-and-click-game-20261206-2000](https://make.fun/badge/best-point-and-click-game-20261206-2000.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000)
+[![rank](https://make.fun/badge/best-point-and-click-game-20261206-2000/zzztthtx-prog/point-click-gull-rock/rank.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000)
+[![reward](https://make.fun/badge/best-point-and-click-game-20261206-2000/zzztthtx-prog/point-click-gull-rock/reward.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000)
+
 # The Last Light of Gull Rock
 
 A point and click adventure for the make.fun best point and click game bounty.
